@@ -1,0 +1,16 @@
+// Hyper-x Turbo Advanced Syntax (Variables, Functions, Loops & Data Sharing)
+let app_name = "HyperX-AI-Core"
+let power_level = 9000
+
+fn boot_engines() {
+    @c: printf("[C Native] Booting %s at Power %d\n", "$app_name", $power_level)
+    @cpp: std::cout << "[C++ Native] Engine Verified: $app_name" << std::endl
+    @java: JVM Verified $app_name
+    @dotnet: CLR Verified $app_name
+}
+
+call boot_engines()
+
+repeat 2 {
+    @py: print(f"[CPython Loop #$loop_index] Processing $app_name with power {$power_level * 2}")
+}

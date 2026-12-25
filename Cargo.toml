@@ -1,0 +1,17 @@
+﻿[package]
+name = "hyperx-turbo"
+version = "0.2.0"
+edition = "2021"
+authors = ["R. Jerushan"]
+license = "MIT OR Apache-2.0"
+
+[[bin]]
+name = "hxt"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0"
+libloading = "0.8"
+pyo3 = { version = "0.22", features = ["auto-initialize"] }
+jni = { version = "0.21", features = ["invocation"] }
+netcorehost = "0.23.0"
